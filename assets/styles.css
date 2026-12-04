@@ -106,3 +106,5 @@ footer.site a,footer.site button.linkish{color:var(--green2)}footer.site nav{dis
 @media(max-width:760px){.route,.related,.form-grid{grid-template-columns:1fr}.doc-hero{padding:22px 18px}.consent{right:14px;bottom:14px}}
 @media print{.consent,.toc,.no-print{display:none!important}.doc-hero{background:none;color:#000;padding:0}.doc-hero h1,.doc-hero p,.doc-hero .eyebrow{color:#000}}
 @media(max-width:760px){body[data-shell="static"] .topbar .crumb{display:none}}
+/* ---------- Study documents ---------- */
+.doc-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}.doc-list li{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.doc-list .btn{min-width:64px;text-align:center;text-decoration:none;font:600 12px Poppins,Arial}
