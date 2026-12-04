@@ -1,142 +1,786 @@
 {
-  "meta": {
-    "version": "3.1.0-remediated",
-    "last_updated": "2026-12-04",
-    "sample_composition_badge": "Directional Diagnostic Baseline: 98 Surveyed Records — Maguindanao: 57 (58.2%), Lanao del Sur: 21 (21.4%), Basilan: 9 (9.2%), Sulu: 7 (7.1%), Tawi-Tawi: 4 (4.1%) [1, 2].",
-    "methodological_disclaimer": "This baseline dataset reflects 98 non-probability survey records gathered during capacity-building engagements and must be interpreted under the principle of evidence proportionality [1, 2]. Regional averages are heavily weighted by Maguindanao and do not constitute a population-weighted census of all BARMM LGUs [2, 3]."
+ "meta": {
+  "version": "3.2.0",
+  "last_updated": "2026-12-05",
+  "edition": "Remediated edition (PPP-Research-01, December 2026)",
+  "scope_note": "Headline figures describe the current-BARMM subset (91 records). Sulu's 7 records are a comparative survey area: Sulu has been part of Region IX since Executive Order No. 91, s. 2025.",
+  "methodological_disclaimer": "98 non-probability respondent records gathered during MTIT-BOI field activities. The respondent record, not the LGU, is the unit of analysis. Percentages use valid responses; area figures with valid n below 10 are indicative only."
+ },
+ "dimensions": [
+  {
+   "n": 1,
+   "name": "Legal and regulatory",
+   "evidence": "Mandate and authority; enabling ordinances/resolutions; legal opinion; approvals pathway; land tenure and rights; regulatory permits.",
+   "levels": [
+    "No documented mandate or legal pathway; material authority gaps.",
+    "Initial legal review or draft instrument exists; pathway incomplete.",
+    "Mandate and approvals pathway documented; required legal checks evidenced.",
+    "Legal framework routinely applied, monitored and updated."
+   ],
+   "response": "Issue BARMM PPP policy/guidance; map approval routes and responsibilities; develop legal checklists.",
+   "outputs": "Approved policy/guidance; legal pathway map; checklist; legal reviews."
   },
-  "overview_kpis": [
-    {
-      "id": "kpi_readiness_mean",
-      "label": "Pooled Respondent Readiness Mean",
-      "value": "2.22 / 4.00",
-      "interpretation": "A Little Ready (Directional Baseline)",
-      "tooltip": "Calculated across available responses on a 4-point scale (1=Not Ready, 2=A Little Ready, 3=Ready, 4=Very Much Ready) [4, 5].",
-      "what_this_tells_us": "This pooled mean of 2.22 reflects developmental rather than mature capability [5]. Because Maguindanao accounts for 58.2% of total survey records (57 of 98), this figure is heavily weighted by Maguindanao's baseline and must not be used as a representative census score for all BARMM LGUs [1-3]."
-    },
-    {
-      "id": "kpi_lgu_readiness_mean",
-      "label": "Perceived LGU Readiness Mean",
-      "value": "2.40 / 4.00",
-      "interpretation": "Developmental Institutional Base",
-      "tooltip": "Perceived institutional capability as reported by survey participants [5, 6].",
-      "what_this_tells_us": "Perceived LGU readiness (2.40) slightly exceeds individual respondent readiness (2.22), indicating awareness of institutional structures even where individual technical confidence remains limited [5, 7]."
-    },
-    {
-      "id": "kpi_awareness_rate",
-      "label": "Overall PPP Awareness",
-      "value": "57.14%",
-      "interpretation": "56 of 98 Respondents Heard of PPP",
-      "tooltip": "Percentage of respondents who reported familiarity with PPP concepts [6, 8].",
-      "what_this_tells_us": "Only 3 of 85 recorded responses were classified as High awareness [6]. High conceptual awareness does not equal operational capability, as seen in Tawi-Tawi where 100% reported awareness yielded a 1.50 readiness score [9, 10]."
-    }
-  ],
-  "area_profiles": {
-    "sulu": {
-      "province": "Sulu",
-      "sample_size": 7,
-      "awareness_rate": "0.00%*",
-      "respondent_readiness_mean": 2.83,
-      "lgu_readiness_mean": 2.50,
-      "dominant_signal": "High readiness signal requiring targeted validation [11, 12]",
-      "validation_badge": {
-        "type": "Data Caution",
-        "badge_color": "amber",
-        "title": "Data Caution: Validation Required",
-        "message": "Readiness scores (2.83 respondent / 2.50 LGU) are derived from a small sample (n=7) comprising LGU personnel alongside TESDA/cooperative-related participants [12, 13]. Recorded PPP knowledge is weak and 3 of 7 awareness responses were blank [7, 12]. Administrative verification is mandatory before applying these figures to policy or funding allocations [13, 14]."
-      }
-    },
-    "tawi_tawi": {
-      "province": "Tawi-Tawi",
-      "sample_size": 4,
-      "awareness_rate": "100.00%",
-      "respondent_readiness_mean": 1.50,
-      "lgu_readiness_mean": 1.50,
-      "dominant_signal": "Awareness-Readiness Implementation Gap [10, 11]",
-      "validation_badge": {
-        "type": "Capability Gap",
-        "badge_color": "blue",
-        "title": "Awareness–Implementation Gap",
-        "message": "High basic awareness (100.0%, 4/4 respondents) contrasts sharply with low perceived implementation readiness (1.50 mean) [9, 10]. Priority emphasis must focus on practical project structuring and technical assistance rather than general awareness seminars [13, 15]."
-      }
-    },
-    "maguindanao": {
-      "province": "Maguindanao (including SGA)",
-      "sample_size": 57,
-      "awareness_rate": "54.39%",
-      "respondent_readiness_mean": 2.14,
-      "lgu_readiness_mean": 2.32,
-      "dominant_signal": "Broad regional baseline exerting major influence on pooled dataset [16, 17]",
-      "validation_badge": {
-        "type": "Sample Weight Notice",
-        "badge_color": "green",
-        "title": "Broad Baseline (58.2% Sample Weight)",
-        "message": "Contributes 57 of 98 regional records (58.16%) [1, 16]. Provides a solid foundation for scaled pipeline development and project screening clinics [15, 18]."
-      }
-    },
-    "lanao_del_sur": {
-      "province": "Lanao del Sur",
-      "sample_size": 21,
-      "awareness_rate": "76.19%",
-      "respondent_readiness_mean": 2.45,
-      "lgu_readiness_mean": 2.82,
-      "dominant_signal": "Strongest institutional-readiness signal in dataset [11, 12]",
-      "validation_badge": {
-        "type": "Pipeline Priority",
-        "badge_color": "emerald",
-        "title": "Emerging Institutional Base",
-        "message": "Strongest readiness profile in the baseline dataset [11, 12]. Primary candidate for intermediate technical modules, pre-feasibility clinics, and pilot project structuring [15, 18]."
-      }
-    },
-    "basilan": {
-      "province": "Basilan",
-      "sample_size": 9,
-      "awareness_rate": "55.56%",
-      "respondent_readiness_mean": 2.11,
-      "lgu_readiness_mean": 2.38,
-      "dominant_signal": "Foundational awareness with technical capacity requirements [11, 15]",
-      "validation_badge": {
-        "type": "Foundational Support",
-        "badge_color": "slate",
-        "title": "Foundational Orientation Required",
-        "message": "Moderate awareness (55.56%) with high reliance on BARMM ministries for PPP information (75%) [11, 19]. Requires legal orientation, institutional role definition, and basic feasibility training [15]."
-      }
-    }
+  {
+   "n": 2,
+   "name": "Governance and institutional",
+   "evidence": "PPP focal person/team; staffing and competencies; delegations; committee terms of reference; inter-agency coordination and decision records.",
+   "levels": [
+    "No assigned focal person/team or defined responsibilities.",
+    "Focal person or ad hoc team exists; roles and processes incomplete.",
+    "Designated team, approved roles and functioning coordination arrangements.",
+    "Resourced institutional unit/team with routine performance review."
+   ],
+   "response": "Establish inter-agency coordination; designate focal persons; define roles and decision rights.",
+   "outputs": "Coordination mechanism; focal-person roster; terms of reference; workplan."
   },
-  "project_register": {
-    "section_title": "Unscreened LGU Concept Register",
-    "section_disclaimer": "Identified during baseline stakeholder engagements [1, 20]. These project ideas reflect initial LGU interest and have NOT undergone legal, financial, environmental, or technical Stage-Gate screening [21, 22].",
-    "concept_status_pill": "Unverified Concept",
-    "screening_workflow_link": "#stage-gate-intake-clinic"
+  {
+   "n": 3,
+   "name": "Project preparation and technical",
+   "evidence": "Project concept; options analysis; pre-feasibility and feasibility; demand forecasts; engineering; environmental, social and climate safeguards.",
+   "levels": [
+    "No documented project concept or preparation process.",
+    "Concept notes or preliminary studies exist but key analyses are missing.",
+    "Adequate studies and documented quality review support project decisions.",
+    "Repeatable project preparation system with quality assurance and updating."
+   ],
+   "response": "Adopt screening/preparation gates; develop concept and pre-feasibility templates; build technical capability.",
+   "outputs": "Project inventory; screened pipeline; pre-feasibility reports; safeguards records."
   },
-  "operational_assessment_register": {
-    "mode": "Administrative Desk-Audit Verification",
-    "verification_checklist": [
-      {
-        "id": "chk_eo_focal",
-        "label": "Executed LGU Executive Order designating a PPP Focal Unit / Person",
-        "category": "Institutional Capacity"
-      },
-      {
-        "id": "chk_aip_inclusion",
-        "label": "Project concept listed in Annual Investment Plan (AIP) or Local Development Plan",
-        "category": "Planning Alignment"
-      },
-      {
-        "id": "chk_sanggunian_res",
-        "label": "Sanggunian Resolution authorizing PPP project development",
-        "category": "Legal Authority"
-      },
-      {
-        "id": "chk_row_status",
-        "label": "Documented Right-of-Way (ROW) and land availability assessment",
-        "category": "Technical & Land Feasibility"
-      }
-    ],
-    "demonstrated_maturity_tiers": [
-      { "level": "Tier 1: Concept Stage", "requirement": "0–1 Documents Verified" },
-      { "level": "Tier 2: Framework Ready", "requirement": "2–3 Documents Verified" },
-      { "level": "Tier 3: Transaction Ready", "requirement": "All 4 Documents Verified" }
-    ]
+  {
+   "n": 4,
+   "name": "Financial and fiscal",
+   "evidence": "Affordability; budget forecasts; revenue assumptions; fiscal commitments; contingent liabilities; value-for-money and risk allocation.",
+   "levels": [
+    "No affordability or fiscal-risk analysis.",
+    "Preliminary cost/revenue estimates; incomplete affordability or risk work.",
+    "Documented affordability and fiscal-risk assessment with budget coordination.",
+    "Regular fiscal-risk monitoring, disclosure and integration into medium-term planning."
+   ],
+   "response": "Adopt affordability and fiscal-risk protocols; strengthen budget coordination; require transparent value-for-money analysis.",
+   "outputs": "Affordability assessments; fiscal-risk register; budget endorsement; VfM/risk analysis."
+  },
+  {
+   "n": 5,
+   "name": "Procurement and contract management",
+   "evidence": "Procurement strategy; competitive process; bid evaluation capability; contract documentation; performance indicators and contract management plan.",
+   "levels": [
+    "No PPP procurement or contract-management arrangements.",
+    "Initial procurement planning or draft documents; roles and controls incomplete.",
+    "Documented competitive procurement and contract-management arrangements.",
+    "Established procurement/contract management system with performance monitoring."
+   ],
+   "response": "Develop procurement and contract-management guidance; strengthen performance monitoring.",
+   "outputs": "Procurement plan; bid documents; evaluation records; contract-management plan and KPIs."
+  },
+  {
+   "n": 6,
+   "name": "Market and stakeholder readiness",
+   "evidence": "Stakeholder mapping and consultation; market sounding; willingness/ability to pay; competition analysis; investor engagement.",
+   "levels": [
+    "No documented stakeholder or market engagement.",
+    "Initial consultations or investor enquiries; evidence limited or unstructured.",
+    "Structured consultations and market sounding inform project design.",
+    "Regular market engagement and stakeholder feedback integrated into the pipeline."
+   ],
+   "response": "Institutionalise consultation and market sounding; test willingness/ability to pay and competition.",
+   "outputs": "Stakeholder plans; consultation reports; market sounding records; updated assumptions."
   }
+ ],
+ "levels": [
+  {
+   "l": "Level 1 — Nascent",
+   "d": "No documented system or demonstrated capability; critical gaps remain.",
+   "support": "PPP awareness; legal/role orientation; focal-person designation; concept development.",
+   "progress": "Establish minimum mandates, responsibilities and basic records."
+  },
+  {
+   "l": "Level 2 — Developing",
+   "d": "Initial arrangements or isolated capability exist, but are incomplete or inconsistently applied.",
+   "support": "Applied workshops and coaching on screening, pre-feasibility, affordability, safeguards and procurement planning.",
+   "progress": "Convert initial arrangements into documented and consistently used procedures."
+  },
+  {
+   "l": "Level 3 — Functional",
+   "d": "Documented procedures, assigned personnel and evidence of implementation are available.",
+   "support": "Advanced feasibility/VfM and fiscal-risk support; procurement simulations; contract-management preparation.",
+   "progress": "Improve consistency, quality assurance, monitoring and coordination."
+  },
+  {
+   "l": "Level 4 — Institutionalised",
+   "d": "Systems are routinely applied, monitored, improved and adequately resourced.",
+   "support": "Peer learning; specialist advice on complex projects; performance benchmarking.",
+   "progress": "Sustain capability and share practice."
+  }
+ ],
+ "gates": [
+  {
+   "g": "Legal authority",
+   "t": "Statutory mandate, approvals pathway, required authorisations."
+  },
+  {
+   "g": "Land and rights",
+   "t": "Ownership/tenure, site control, rights of way, encumbrances."
+  },
+  {
+   "g": "Affordability and fiscal risk",
+   "t": "Affordability over the contract term, budget cover, contingent liabilities."
+  },
+  {
+   "g": "Environmental and social safeguards",
+   "t": "Screening, required assessments, community and rights impacts."
+  },
+  {
+   "g": "Procurement integrity",
+   "t": "Competition, conflict-of-interest controls, probity safeguards."
+  }
+ ],
+ "phases": [
+  {
+   "p": "Phase 1 — Enabling foundations",
+   "y": "2027",
+   "a": "Adopt PPP policy/guidance; clarify legal/approval pathways; establish coordination; design the evidence protocol.",
+   "o": "Policy and governance instruments; focal-person network; evidence protocol.",
+   "gate": "Authority and coordination confirmed."
+  },
+  {
+   "p": "Phase 2 — Pipeline development",
+   "y": "2027–2028",
+   "a": "Inventory project concepts; screen for service need, public value, strategic fit and affordability; prepare a limited pre-feasibility cohort.",
+   "o": "Prioritised inventory; transparent screening; pre-feasibility studies.",
+   "gate": "Credible public-value case."
+  },
+  {
+   "p": "Phase 3 — Transaction preparation",
+   "y": "2028–2030",
+   "a": "Complete feasibility, demand, technical, economic and financial appraisal; affordability and fiscal-risk review; safeguards; market sounding.",
+   "o": "Appraisal package; fiscal-risk review; safeguards; procurement strategy.",
+   "gate": "All critical gates assessed."
+  },
+  {
+   "p": "Phase 4 — Procurement and early implementation",
+   "y": "2030–2032",
+   "a": "Prepare bid documents and contracts; conduct competitive procurement; award only with approvals; establish contract management.",
+   "o": "Procurement records; approved contract; contract-management plan; KPIs.",
+   "gate": "Compliant procurement and approvals."
+  },
+  {
+   "p": "Phase 5 — Scale, learn and institutionalise",
+   "y": "2033–2035",
+   "a": "Review performance and public value; refine policy and templates; expand the pipeline selectively.",
+   "o": "Performance reviews; updated toolkit; stronger systems; continuous improvement.",
+   "gate": "Evidence of public value and performance."
+  }
+ ],
+ "actors": [
+  [
+   "MTIT–BOI",
+   "Lead investment promotion and PPP programme coordination within its mandate; maintain programme records."
+  ],
+  [
+   "BARMM ministries/agencies",
+   "Act as sector sponsors; validate service needs and concepts; provide technical and regulatory input."
+  ],
+  [
+   "LGUs",
+   "Identify local needs; designate focal persons; provide plans, land/asset information and support."
+  ],
+  [
+   "Regional/national oversight and approving bodies",
+   "Provide statutory guidance, review and approvals in accordance with applicable laws and delegations."
+  ],
+  [
+   "Technical assistance partners",
+   "Provide targeted legal, technical, fiscal, safeguards, procurement and capacity support."
+  ]
+ ],
+ "risks": [
+  [
+   "Legal uncertainty or unclear approval route",
+   "Maintain a current legal/approval map and obtain formal review before progression."
+  ],
+  [
+   "Weak preparation and unrealistic demand assumptions",
+   "Use stage gates, independent technical review and proportionate feasibility requirements."
+  ],
+  [
+   "Fiscal exposure and contingent liabilities",
+   "Require affordability, fiscal-risk and budget review before preparation and award."
+  ],
+  [
+   "Land, safeguards and social acceptance issues",
+   "Screen early; document rights and safeguards; engage affected stakeholders."
+  ],
+  [
+   "Insufficient procurement/contract capability",
+   "Use standard documents, competitive processes, probity safeguards and dedicated contract management."
+  ],
+  [
+   "PPP chosen without public-value justification",
+   "Compare PPP with conventional procurement and alternatives; proceed only where justified."
+  ]
+ ],
+ "monitoring": [
+  [
+   "PPP policy and approval pathway",
+   "To be established during 2027 validation",
+   "Policy/guidance and legal pathway map validated before rollout",
+   "Annual / on legal change"
+  ],
+  [
+   "Coordination mechanism",
+   "Not yet confirmed in this study",
+   "Formal ToR, membership, secretariat, workplan and quarterly reporting",
+   "Quarterly"
+  ],
+  [
+   "LGUs with verified artifacts at maturity Levels 2, 3 and 4",
+   "No artifacts registered yet",
+   "Evidence Register count by level, from documents LGUs already issue",
+   "At each administrative trigger; annual summary"
+  ],
+  [
+   "Project concepts screened",
+   "Baseline to be set through the List of PPP Projects (RA 11966 Sec. 6)",
+   "All listed concepts screened against agreed criteria; MCA outputs on file",
+   "Quarterly"
+  ],
+  [
+   "Transaction packages",
+   "No verified pipeline established",
+   "Complete appraisal, affordability, fiscal-risk and safeguards review at each stage gate",
+   "At each stage gate"
+  ],
+  [
+   "Contract performance",
+   "No project-level baseline in this study",
+   "Monitoring reports to the PPP Center (RA 11966 Sec. 16) logged in the Register",
+   "Quarterly / annual"
+  ]
+ ],
+ "clarifications": [
+  [
+   "Lanao (21 records)",
+   "Reported as Lanao del Sur, provisionally.",
+   "Confirm from the master list that no record came from the BARMM-affiliated municipalities of Lanao del Norte; provide municipality/LGU mapping."
+  ],
+  [
+   "Maguindanao (57 records)",
+   "Reported as Maguindanao del Norte, Maguindanao del Sur and SGA (combined).",
+   "Provide respondent-level mapping to separate the two provinces and the Special Geographic Area (PSA interim grouping), if the records permit."
+  ],
+  [
+   "Sulu (7 records)",
+   "Comparative survey area (Region IX since EO 91, s. 2025); excluded from all BARMM aggregates.",
+   "Confirm field dates (before or after 9 September 2024) and identify TESDA/cooperative records. No BARMM follow-up is programmed."
+  ],
+  [
+   "Respondent identifiers",
+   "No municipality, LGU, office, designation or agency key.",
+   "Retrieve the respondent master list, attendance sheets or enumerator log keyed to records 1–98 (administrative retrieval, not new research)."
+  ],
+  [
+   "Sampling and fieldwork",
+   "Purposive/activity-based selection; field dates and role register not supplied.",
+   "Provide survey protocol, field dates and respondent metadata from existing MTIT-BOI activity files."
+  ]
+ ],
+ "actions": [
+  [
+   "D-01",
+   "Retrieve respondent master list and assign PSGC codes to records 1–98",
+   "Open"
+  ],
+  [
+   "D-02",
+   "Confirm Lanao province and municipalities from the master list",
+   "Open"
+  ],
+  [
+   "D-03",
+   "Disaggregate Maguindanao del Norte / del Sur / SGA if source records permit",
+   "Open"
+  ],
+  [
+   "D-04",
+   "Confirm Sulu field dates relative to 9 September 2024",
+   "Open"
+  ],
+  [
+   "E-01",
+   "Create the Evidence Register tab (PSGC × instrument × date × level)",
+   "Open"
+  ],
+  [
+   "E-02",
+   "Memo asking LGUs to copy MTIT-BOI on List of PPP Projects submissions and PPP Unit orders",
+   "Open"
+  ],
+  [
+   "V-01",
+   "Confirm six-dimension scorecard and critical gates",
+   "For validation"
+  ],
+  [
+   "V-02",
+   "Confirm lead agency and inter-agency coordination roles",
+   "For validation"
+  ]
+ ],
+ "agenda": [
+  [
+   "Opening and scope",
+   "Purpose, limitations, geographic treatment (Sulu comparative; Maguindanao combined) and evidence rules."
+  ],
+  [
+   "Survey findings",
+   "Consolidated descriptive results and denominators."
+  ],
+  [
+   "Data quality",
+   "Respondent mapping and missing metadata."
+  ],
+  [
+   "Readiness framework",
+   "Six dimensions, maturity descriptors and critical gates."
+  ],
+  [
+   "Policy and roadmap",
+   "Priorities, sequencing, roles and indicators."
+  ],
+  [
+   "Close-out",
+   "Owners, timelines and unresolved matters."
+  ]
+ ],
+ "dictionary": [
+  [
+   "Heard of PPP",
+   "B",
+   "Y or N",
+   "1 = Yes; 2 = No",
+   "Prior exposure to the PPP concept."
+  ],
+  [
+   "PPP awareness",
+   "V",
+   "Rate",
+   "L = Low; M = Medium; H = High",
+   "Self-rated awareness level (lowercase “l” normalised to L)."
+  ],
+  [
+   "PPP participation",
+   "W",
+   "N or Y",
+   "1 = Yes; 2 = No",
+   "Reported participation in PPP-related activities."
+  ],
+  [
+   "Respondent readiness",
+   "AQ",
+   "Readiness you",
+   "1 = Not ready … 4 = Very much ready",
+   "Self-assessed readiness."
+  ],
+  [
+   "Perceived LGU readiness",
+   "AR",
+   "Readiness LGU",
+   "1 = Not ready … 4 = Very much ready",
+   "Respondent’s perception of LGU readiness."
+  ]
+ ],
+ "sources": [
+  [
+   "PPP-Research-01 (Semi-final) — MTIT-BOI PPP readiness study",
+   "Original 130-page study as submitted; PDF, DOCX and Markdown in docs/study."
+  ],
+  [
+   "PPP-Research-01 (Remediated) — December 2026 edition",
+   "Remediation A1–A14, Embedded Readiness Evidence Register, rewrite of research-dependent recommendations; PDF, DOCX and Markdown in docs/study."
+  ],
+  [
+   "Deliverable B — PPP Readiness & Investment Workbook V3",
+   "98 raw records; recalculated indicators (tools/build_data.py)."
+  ],
+  [
+   "Deliverables A and C; Supplementary Validation Pack V3",
+   "Six-dimension framework, critical gates, roadmap 2027–2035, data clarifications."
+  ],
+  [
+   "RA 11966 (PPP Code) and IRR; BAA No. 49 (Bangsamoro Local Governance Code); RA 11054",
+   "Legal basis of the evidence instruments. Verify current implementing issuances before formal adoption."
+  ],
+  [
+   "Supreme Court ruling on Sulu (final 26 Nov 2024); EO No. 91, s. 2025; PSA PSGC releases",
+   "Geographic treatment of Sulu, Maguindanao del Norte/del Sur and the SGA."
+  ]
+ ],
+ "study": {
+  "documents": [
+   {
+    "edition": "Semi-final",
+    "label": "As submitted to MTIT-BOI",
+    "pages": 130,
+    "files": [
+     [
+      "PDF",
+      "docs/study/PPP-Research-01-Semi-Final.pdf",
+      "Original"
+     ],
+     [
+      "DOCX",
+      "docs/study/PPP-Research-01-Semi-Final.docx",
+      "Editable rebuild, same layout"
+     ],
+     [
+      "MD",
+      "docs/study/PPP-Research-01-Semi-Final.md",
+      "Plain text"
+     ]
+    ]
+   },
+   {
+    "edition": "Remediated",
+    "label": "December 2026 edition with remediation applied",
+    "pages": 136,
+    "files": [
+     [
+      "PDF",
+      "docs/study/PPP-Research-01-Remediated.pdf",
+      "Print-ready"
+     ],
+     [
+      "DOCX",
+      "docs/study/PPP-Research-01-Remediated.docx",
+      "Editable"
+     ],
+     [
+      "MD",
+      "docs/study/PPP-Research-01-Remediated.md",
+      "Plain text"
+     ]
+    ]
+   }
+  ],
+  "remediation": [
+   [
+    "A1",
+    "Percentages re-based on valid responses, as the study's own missing-data rule requires",
+    "Heard of PPP: 59.6% of 94 valid (all records); 62.2% of 90 (current-BARMM)"
+   ],
+   [
+    "A2",
+    "Sulu reported as a comparative survey area and removed from BARMM aggregates",
+    "Annex A; headline figures use the 91-record current-BARMM subset"
+   ],
+   [
+    "A3",
+    "Geography labels corrected",
+    "Maguindanao del Norte/del Sur/SGA (combined); Lanao del Sur provisional; 2nd BDP 2023–2028"
+   ],
+   [
+    "A4",
+    "Unit of analysis is the respondent record, not the LGU",
+    "“LGU readiness” is a respondent's perception of their LGU"
+   ],
+   [
+    "A5",
+    "No verbal interpretation of area figures with valid n below 10 (‡)",
+    "Basilan (9) and Tawi-Tawi (4) indicative only; thesis re-anchored on pooled data"
+   ],
+   [
+    "A6",
+    "One banding rule for means plus the share rating Ready or better",
+    "1.00–1.75 Not ready; 1.76–2.50 A little ready; 2.51–3.25 Ready; 3.26–4.00 Very much ready"
+   ],
+   [
+    "A7",
+    "LGU-vs-self difference tested on paired answers",
+    "+0.17 points on 76 pairs (95% bootstrap 0.04–0.32); 51 identical — small"
+   ],
+   [
+    "A8",
+    "Area profiles reframed as provisional program-entry hypotheses; tables alphabetical",
+    "An area moves only on administrative evidence"
+   ],
+   [
+    "A9",
+    "Participation used as the behavioural indicator",
+    "Heard but never participated: 45.0% of 80 — the largest group"
+   ],
+   [
+    "A10",
+    "“Randomly selected” replaced by purposive/activity-based selection",
+    "Section 1.4 aligned with Section 4.3"
+   ],
+   [
+    "A11",
+    "Self-report caveat points to documentary verification through routine workflows",
+    "No re-survey"
+   ],
+   [
+    "A12",
+    "Section numbering corrected throughout",
+    "e.g. Chapter 5's 4.25–4.30 become 5.3–5.8"
+   ],
+   [
+    "A13",
+    "Legal framing: LGU PPPs in BARMM proceed under RA 11966 (BAA 49 IRR)",
+    "For confirmation by MTIT legal counsel"
+   ],
+   [
+    "A14",
+    "Shari'ah-compliance consideration added to project screening",
+    "Flag only; the survey did not measure Islamic-finance readiness"
+   ]
+  ],
+  "rewrite": [
+   [
+    "Rec. 14 “Periodic BARMM PPP Readiness Assessment”",
+    "Rec. 14 “Maintain an Embedded Readiness Evidence Register”"
+   ],
+   [
+    "23.19 “Future Validation Strategy”",
+    "“Evidence Continuity Strategy”: record retrieval, published administrative data, Evidence Register"
+   ],
+   [
+    "6.5 Sulu: “Additional LGU-specific assessment is needed”",
+    "Annex A: comparative record; any follow-up is for Region IX institutions"
+   ],
+   [
+    "6.10 “targeted validation”",
+    "Flag anomalies; do not prioritize until supported by administrative evidence"
+   ],
+   [
+    "Phase plans: “Conduct periodic readiness assessments”",
+    "Update the Evidence Register at each administrative trigger"
+   ],
+   [
+    "10.8 KPIs “Repeat survey / repeat assessment”",
+    "LGUs with verified artifacts at Levels 2–4; days from PIS to LDC confirmation"
+   ],
+   [
+    "Chapter 11 “Research Governance, Validation and Data Quality”",
+    "“Data Stewardship, Evidence Governance and Data Quality”"
+   ]
+  ]
+ },
+ "evidence": {
+  "principle": "Readiness is evidenced by dated, signed documents that LGUs, BARMM ministries or national agencies already produce. MTIT-BOI records each document's existence and date, keyed to PSGC codes. No surveys, FGDs, field validation or periodic assessments.",
+  "instruments": [
+   [
+    "B1",
+    "List of PPP Projects and updates",
+    "RA 11966 Sec. 6 and IRR (updates within 7 days of approval)",
+    "PO, IN, TE, EE"
+   ],
+   [
+    "B2",
+    "LDC confirmation and Sanggunian approval",
+    "RA 11966 Sec. 7",
+    "IN, EE, TE"
+   ],
+   [
+    "B3",
+    "PPP Unit or focal-person designation",
+    "RA 11966 Sec. 28",
+    "IN"
+   ],
+   [
+    "B4",
+    "CDP / LDIP / AIP cycle",
+    "BAA No. 49 Secs. 118, 121, 126",
+    "PO, FI, IN"
+   ],
+   [
+    "B5",
+    "BEDC Annual Investment Program and BDIP",
+    "2nd BDP 2023–2028 investment programming",
+    "PO, EE (context)"
+   ],
+   [
+    "B6",
+    "BLGF Statement of Receipts and Expenditures",
+    "BLGF reporting (LIFT)",
+    "FI (context)"
+   ],
+   [
+    "B7",
+    "COA annual audit report",
+    "RA 11966 Sec. 31; COA audit cycle",
+    "FI, IN, PO (context)"
+   ],
+   [
+    "B8",
+    "CMCI data submission",
+    "DTI CMCI, co-implemented by MTIT",
+    "EE, FI, IN (context)"
+   ],
+   [
+    "B9",
+    "SGLG results (past cycles)",
+    "RA 11292; MILG",
+    "IN, FI, EE (context)"
+   ],
+   [
+    "B10",
+    "PPP Center monitoring and PDMF records",
+    "RA 11966 Secs. 15, 16, 26",
+    "TE, FI"
+   ],
+   [
+    "B11",
+    "Training outputs (attendance, PIS, MCA)",
+    "PPP Center, MinDA and MTIT calendars",
+    "AK, TE, PO"
+   ],
+   [
+    "B12",
+    "Screening review memos",
+    "BPDA–PPP Center MoC (18 Nov 2025); Mindanao PPP Desk (23 Sep 2025)",
+    "TE (context)"
+   ]
+  ],
+  "artifacts": [
+   {
+    "id": "b11-attend",
+    "label": "Attendance at PPP Center / MinDA / MTIT orientation",
+    "inst": "B11",
+    "level": 1
+   },
+   {
+    "id": "b3-order",
+    "label": "PPP Unit or focal-person order",
+    "inst": "B3",
+    "level": 2,
+    "part": "a"
+   },
+   {
+    "id": "b1-list",
+    "label": "List of PPP Projects (or update)",
+    "inst": "B1",
+    "level": 2,
+    "part": "b"
+   },
+   {
+    "id": "b11-pis",
+    "label": "Project Information Sheet filed after training",
+    "inst": "B11",
+    "level": 2,
+    "part": "b"
+   },
+   {
+    "id": "b4-ldip",
+    "label": "PPP candidate PAP in approved LDIP/AIP",
+    "inst": "B4",
+    "level": 2,
+    "part": "b"
+   },
+   {
+    "id": "b11-mca",
+    "label": "MCA / screening output",
+    "inst": "B11",
+    "level": 3
+   },
+   {
+    "id": "b2-ldc",
+    "label": "LDC confirmation of a PPP project",
+    "inst": "B2",
+    "level": 3
+   },
+   {
+    "id": "b4-fund",
+    "label": "Budgeted project-preparation funds",
+    "inst": "B4",
+    "level": 3
+   },
+   {
+    "id": "b2-sang",
+    "label": "Sanggunian approval of a PPP project",
+    "inst": "B2",
+    "level": 4
+   },
+   {
+    "id": "b10-pdmf",
+    "label": "PDMF application",
+    "inst": "B10",
+    "level": 4
+   },
+   {
+    "id": "proc",
+    "label": "Procurement notice for a PPP project",
+    "inst": "B2/B10",
+    "level": 4
+   },
+   {
+    "id": "b10-mon",
+    "label": "Contract-management plan or monitoring report to PPP Center",
+    "inst": "B10",
+    "level": 5
+   },
+   {
+    "id": "b5-aip",
+    "label": "BEDC AIP entry flagged as PPP candidate",
+    "inst": "B5",
+    "level": 0
+   },
+   {
+    "id": "b6-sre",
+    "label": "BLGF SRE ratios",
+    "inst": "B6",
+    "level": 0
+   },
+   {
+    "id": "b7-coa",
+    "label": "COA audit opinion / findings",
+    "inst": "B7",
+    "level": 0
+   },
+   {
+    "id": "b8-cmci",
+    "label": "CMCI pillar scores",
+    "inst": "B8",
+    "level": 0
+   },
+   {
+    "id": "b9-sglg",
+    "label": "SGLG result (past cycle)",
+    "inst": "B9",
+    "level": 0
+   },
+   {
+    "id": "b12-memo",
+    "label": "Screening review memo (BPDA–PPP Center / Mindanao PPP Desk)",
+    "inst": "B12",
+    "level": 0
+   }
+  ],
+  "ladder": [
+   [
+    "Level 0 – No/limited awareness",
+    "No PPP artifact on file"
+   ],
+   [
+    "Level 1 – Awareness",
+    "Attendance at a PPP Center, MinDA or MTIT orientation"
+   ],
+   [
+    "Level 2 – Emerging capability",
+    "PPP Unit/focal order and (List of PPP Projects, Project Information Sheet or LDIP candidate)"
+   ],
+   [
+    "Level 3 – Project-preparation",
+    "MCA/screening output, LDC confirmation or budgeted preparation funds"
+   ],
+   [
+    "Level 4 – Transaction capability",
+    "Sanggunian approval, PDMF application or procurement notice"
+   ],
+   [
+    "Level 5 – Institutionalized",
+    "Contract-management plan or monitoring report to the PPP Center"
+   ]
+  ],
+  "context_note": "Fiscal (B6, B7) and governance (B5, B8, B9, B12) records are context: they never move an LGU up a level."
+ }
 }

@@ -37,7 +37,7 @@
 {"@type":"WebSite","@id":"https://ppp-readiness.mtit-barmm.com/#website","name":"BARMM PPP Readiness","url":"https://ppp-readiness.mtit-barmm.com/","inLanguage":"en-PH","publisher":{"@id":"https://ppp-readiness.mtit-barmm.com/#org"}},
 {"@type":"GovernmentOrganization","@id":"https://ppp-readiness.mtit-barmm.com/#org","name":"Bureau of Investments, Ministry of Trade, Investments and Tourism (MTIT) – BARMM","url":"https://ppp-readiness.mtit-barmm.com/","logo":"https://ppp-readiness.mtit-barmm.com/assets/mtit-icon-512.png","email":"boi@bangsamoro.gov.ph","telephone":"+63-64-557-2819","address":{"@type":"PostalAddress","streetAddress":"Bangsamoro Government Complex","addressLocality":"Cotabato City","postalCode":"9600","addressCountry":"PH"},"contactPoint":{"@type":"ContactPoint","contactType":"PPP readiness inquiries","email":"boi@bangsamoro.gov.ph","url":"https://ppp-readiness.mtit-barmm.com/public/contact.html"}},
 {"@type":"WebApplication","name":"BARMM PPP Readiness Dashboard","url":"https://ppp-readiness.mtit-barmm.com/","termsOfService":"https://ppp-readiness.mtit-barmm.com/public/terms-of-service.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","inLanguage":"en-PH","description":"Dashboard on PPP awareness, perceived readiness, institutional readiness framework and implementation roadmap for BARMM.","publisher":{"@type":"GovernmentOrganization","name":"Ministry of Trade, Investments and Tourism – Bureau of Investments, BARMM"}},
-{"@type":"Dataset","name":"BARMM PPP readiness survey, 98 respondent records","description":"Descriptive respondent data on PPP awareness, participation and self-reported readiness across Basilan, Sulu, Tawi-Tawi, Lanao and Maguindanao. Not statistically representative of all BARMM LGUs.","spatialCoverage":"Bangsamoro Autonomous Region in Muslim Mindanao, Philippines","creator":{"@type":"Person","name":"Alvin M. Silva, MDM"}}]}
+{"@type":"Dataset","name":"BARMM PPP readiness survey, 98 respondent records","description":"Descriptive respondent data on PPP awareness, participation and self-reported readiness across Basilan, Lanao del Sur, Maguindanao (combined) and Tawi-Tawi, with Sulu (Region IX since EO 91, s. 2025) as a comparative survey area. Not statistically representative of all BARMM LGUs.","spatialCoverage":"Bangsamoro Autonomous Region in Muslim Mindanao, Philippines","creator":{"@type":"Person","name":"Alvin M. Silva, MDM"}}]}
 </script>
 </head>
 <body>
@@ -56,8 +56,9 @@
  </nav>
  <div class="nav-label">Evidence &amp; Administration</div>
  <nav class="nav" aria-label="Evidence and administration">
+  <button data-page="study"><span>▧</span>Study Documents</button>
   <button data-page="validation"><span>✓</span>Validation Pack</button>
-  <button data-page="register"><span>＋</span>Assessment Register</button>
+  <button data-page="register"><span>＋</span>Evidence Register</button>
   <button data-page="sources"><span>⚙</span>Data &amp; Sources</button>
  </nav>
  <div class="nav-label">Help &amp; Policies</div>
@@ -70,26 +71,29 @@
    <a href="/public/cookie-policy.html">Cookie Policy &amp; Settings</a>
   </div>
  </nav>
- <div class="sidebar-foot">MTIT – Bureau of Investments<br>BARMM · PPP Readiness Programme<br><span style="opacity:.7">Version 3 · Working draft · Nov 2026</span></div>
+ <div class="sidebar-foot">MTIT – Bureau of Investments<br>BARMM · PPP Readiness Programme<br><span style="opacity:.7">Version 3.2 · Remediated edition · Dec 2026</span></div>
 </aside>
 <main class="main" id="main" tabindex="-1">
  <header class="topbar"><div style="display:flex;align-items:center;gap:14px"><button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button><div class="crumb" id="breadcrumb">WORKSPACE / OVERVIEW</div></div>
  <div class="top-actions"><span class="pill" id="dataStatus">Loading data…</span><button class="btn" id="themeBtn" aria-label="Toggle dark mode">◐</button><button class="btn" id="installBtn" style="display:none">↓ <span>Install app</span></button><button class="btn primary" id="printBtn">↧ <span>Export view</span></button></div></header>
  <div class="content" id="content">
-  <noscript><div class="notice">This dashboard needs JavaScript. Summary: of 94 valid responses, 59.6% had heard of PPP; 54.1% of 85 rated their awareness as Low; 29.6% of 81 reported PPP participation. Results are descriptive of 98 respondents and are not representative of all BARMM LGUs.</div></noscript>
+  <noscript><div class="notice">This dashboard needs JavaScript. Summary (current-BARMM subset, 91 records): 62.2% of 90 valid responses had heard of PPP; 3 of 82 rated their awareness High; 30.0% of 80 reported PPP participation; mean readiness 2.18 (self) and 2.39 (LGU), both “A little ready”. Across all 98 records, 59.6% of 94 had heard of PPP. Sulu’s 7 records are a comparative area (Region IX since EO 91, s. 2025). Results are descriptive and not representative of all BARMM LGUs. The study (semi-final and remediated) is available under docs/study/.</div></noscript>
   <section class="page" id="page-overview"></section><section class="page" id="page-findings"></section><section class="page" id="page-areas"></section>
   <section class="page" id="page-framework"></section><section class="page" id="page-gates"></section><section class="page" id="page-roadmap"></section>
-  <section class="page" id="page-validation"></section><section class="page" id="page-register"></section><section class="page" id="page-sources"></section>
+  <section class="page" id="page-study"></section><section class="page" id="page-validation"></section><section class="page" id="page-register"></section><section class="page" id="page-sources"></section>
   <footer class="site">© MTIT–BARMM, Bureau of Investments. Prepared by Alvin M. Silva, MDM. Descriptive evidence only; not legal, financial or investment advice. This is a working draft for validation; no LGU maturity rating or ranking is assigned.
  <nav aria-label="Footer"><a href="public/contact.html">Contact Us</a><a href="public/terms-of-service.html">Terms of Service</a><a href="public/privacy-policy.html">Privacy Policy</a><a href="public/cookie-policy.html">Cookie Policy</a><button type="button" class="linkish" data-cookie-settings>Cookie settings</button></nav></footer>
  </div>
 </main></div>
-<div class="modal-back" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="modal"><div class="modal-head"><h2 id="mTitle">Add assessment record</h2><button class="icon-btn" id="mClose" aria-label="Close">✕</button></div>
+<div class="modal-back" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="modal"><div class="modal-head"><h2 id="mTitle">Add register record</h2><button class="icon-btn" id="mClose" aria-label="Close">✕</button></div>
 <form id="regForm">
-<label for="f_type">Record type *</label><select id="f_type" name="type" required><option>Dimension rating</option><option>Critical gate</option></select>
+<label for="f_type">Record type *</label><select id="f_type" name="type" required><option>Evidence artifact</option><option>Dimension rating</option><option>Critical gate</option></select>
 <label for="f_unit">LGU / implementing agency *</label><input id="f_unit" name="unit" required>
-<label for="f_project">Project / concept (for gates)</label><input id="f_project" name="project">
-<label for="f_item">Dimension or gate *</label><select id="f_item" name="item" required></select>
+<div class="ev-only"><label for="f_psgc">PSGC code</label><input id="f_psgc" name="psgc" inputmode="numeric" pattern="[0-9]{9,10}" title="9- or 10-digit PSGC code">
+<label for="f_docdate">Document date</label><input id="f_docdate" name="docdate" type="date">
+<label for="f_office">Issuing office</label><input id="f_office" name="office"></div>
+<div class="gate-only" hidden><label for="f_project">Project / concept (for gates)</label><input id="f_project" name="project"></div>
+<label for="f_item">Document, dimension or gate *</label><select id="f_item" name="item" required></select>
 <label for="f_status">Status *</label><select id="f_status" name="status" required></select>
 <label for="f_conf">Evidence confidence</label><select id="f_conf" name="conf"><option>Not Rated</option><option>High</option><option>Medium</option><option>Low</option></select>
 <label for="f_ev">Evidence reference and rationale *</label><textarea id="f_ev" name="evidence" required></textarea>

@@ -1,6 +1,33 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-12-05",
  "source": "Deliverable B V3 workbook, Raw Data sheet (98 records), recalculated",
+ "rules": {
+  "denominator": "valid responses; blanks stay missing",
+  "headline_scope": "current-BARMM subset (91 records, excludes Sulu)",
+  "small_n": 10,
+  "bands": [
+   {
+    "upto": 1.75,
+    "label": "Not ready"
+   },
+   {
+    "upto": 2.5,
+    "label": "A little ready"
+   },
+   {
+    "upto": 3.25,
+    "label": "Ready"
+   },
+   {
+    "upto": 4.0,
+    "label": "Very much ready"
+   }
+  ],
+  "bootstrap": {
+   "seed": 11966,
+   "reps": 10000
+  }
+ },
  "all": {
   "records": 98,
   "heard": {
@@ -17,6 +44,10 @@
      "count": 38,
      "pct": 40.4
     }
+   ],
+   "ci95": [
+    49.5,
+    68.9
    ]
   },
   "aware": {
@@ -54,6 +85,10 @@
      "count": 57,
      "pct": 70.4
     }
+   ],
+   "ci95": [
+    20.8,
+    40.3
    ]
   },
   "self": {
@@ -80,7 +115,17 @@
      "count": 9,
      "pct": 10.0
     }
-   ]
+   ],
+   "mean": 2.22,
+   "band": "A little ready",
+   "ready_plus": {
+    "count": 31,
+    "pct": 34.4,
+    "ci95": [
+     25.4,
+     44.7
+    ]
+   }
   },
   "lgu": {
    "n": 82,
@@ -106,8 +151,67 @@
      "count": 12,
      "pct": 14.6
     }
+   ],
+   "mean": 2.4,
+   "band": "A little ready",
+   "ready_plus": {
+    "count": 34,
+    "pct": 41.5,
+    "ci95": [
+     31.4,
+     52.3
+    ]
+   }
+  },
+  "paired": {
+   "n": 82,
+   "mean_diff": 0.13,
+   "ci95": [
+    0.0,
+    0.27
+   ],
+   "higher": 19,
+   "same": 53,
+   "lower": 10
+  },
+  "crosstab": {
+   "n": 81,
+   "cells": [
+    {
+     "heard": "Yes",
+     "participated": "Yes",
+     "count": 15,
+     "pct": 18.5,
+     "self_mean": 2.57,
+     "self_n": 14
+    },
+    {
+     "heard": "Yes",
+     "participated": "No",
+     "count": 36,
+     "pct": 44.4,
+     "self_mean": 2.03,
+     "self_n": 33
+    },
+    {
+     "heard": "No",
+     "participated": "Yes",
+     "count": 9,
+     "pct": 11.1,
+     "self_mean": 3.0,
+     "self_n": 7
+    },
+    {
+     "heard": "No",
+     "participated": "No",
+     "count": 21,
+     "pct": 25.9,
+     "self_mean": 1.95,
+     "self_n": 21
+    }
    ]
-  }
+  },
+  "indicative": false
  },
  "current": {
   "records": 91,
@@ -125,6 +229,10 @@
      "count": 34,
      "pct": 37.8
     }
+   ],
+   "ci95": [
+    51.9,
+    71.5
    ]
   },
   "aware": {
@@ -162,6 +270,10 @@
      "count": 56,
      "pct": 70.0
     }
+   ],
+   "ci95": [
+    21.1,
+    40.8
    ]
   },
   "self": {
@@ -188,7 +300,17 @@
      "count": 8,
      "pct": 9.5
     }
-   ]
+   ],
+   "mean": 2.18,
+   "band": "A little ready",
+   "ready_plus": {
+    "count": 26,
+    "pct": 31.0,
+    "ci95": [
+     22.1,
+     41.5
+    ]
+   }
   },
   "lgu": {
    "n": 76,
@@ -214,8 +336,67 @@
      "count": 11,
      "pct": 14.5
     }
+   ],
+   "mean": 2.39,
+   "band": "A little ready",
+   "ready_plus": {
+    "count": 32,
+    "pct": 42.1,
+    "ci95": [
+     31.6,
+     53.3
+    ]
+   }
+  },
+  "paired": {
+   "n": 76,
+   "mean_diff": 0.17,
+   "ci95": [
+    0.04,
+    0.32
+   ],
+   "higher": 18,
+   "same": 51,
+   "lower": 7
+  },
+  "crosstab": {
+   "n": 80,
+   "cells": [
+    {
+     "heard": "Yes",
+     "participated": "Yes",
+     "count": 15,
+     "pct": 18.8,
+     "self_mean": 2.57,
+     "self_n": 14
+    },
+    {
+     "heard": "Yes",
+     "participated": "No",
+     "count": 36,
+     "pct": 45.0,
+     "self_mean": 2.03,
+     "self_n": 33
+    },
+    {
+     "heard": "No",
+     "participated": "Yes",
+     "count": 9,
+     "pct": 11.3,
+     "self_mean": 3.0,
+     "self_n": 7
+    },
+    {
+     "heard": "No",
+     "participated": "No",
+     "count": 20,
+     "pct": 25.0,
+     "self_mean": 1.85,
+     "self_n": 20
+    }
    ]
-  }
+  },
+  "indicative": false
  },
  "areas": {
   "Basilan": {
@@ -234,6 +415,10 @@
       "count": 4,
       "pct": 44.4
      }
+    ],
+    "ci95": [
+     26.7,
+     81.1
     ]
    },
    "aware": {
@@ -271,6 +456,10 @@
       "count": 4,
       "pct": 100.0
      }
+    ],
+    "ci95": [
+     0.0,
+     49.0
     ]
    },
    "self": {
@@ -297,7 +486,17 @@
       "count": 0,
       "pct": 0.0
      }
-    ]
+    ],
+    "mean": 2.11,
+    "band": "A little ready",
+    "ready_plus": {
+     "count": 2,
+     "pct": 22.2,
+     "ci95": [
+      6.3,
+      54.7
+     ]
+    }
    },
    "lgu": {
     "n": 8,
@@ -323,224 +522,67 @@
       "count": 1,
       "pct": 12.5
      }
-    ]
-   }
-  },
-  "Sulu": {
-   "records": 7,
-   "heard": {
+    ],
+    "mean": 2.38,
+    "band": "A little ready",
+    "ready_plus": {
+     "count": 2,
+     "pct": 25.0,
+     "ci95": [
+      7.1,
+      59.1
+     ]
+    }
+   },
+   "paired": {
+    "n": 8,
+    "mean_diff": 0.12,
+    "ci95": [
+     -0.38,
+     0.75
+    ],
+    "higher": 1,
+    "same": 6,
+    "lower": 1
+   },
+   "crosstab": {
     "n": 4,
-    "missing": 3,
-    "counts": [
+    "cells": [
      {
-      "cat": "Yes",
+      "heard": "Yes",
+      "participated": "Yes",
       "count": 0,
-      "pct": 0.0
+      "pct": 0.0,
+      "self_mean": null,
+      "self_n": 0
      },
      {
-      "cat": "No",
-      "count": 4,
-      "pct": 100.0
-     }
-    ]
-   },
-   "aware": {
-    "n": 3,
-    "missing": 4,
-    "counts": [
-     {
-      "cat": "Low",
-      "count": 3,
-      "pct": 100.0
-     },
-     {
-      "cat": "Medium",
-      "count": 0,
-      "pct": 0.0
-     },
-     {
-      "cat": "High",
-      "count": 0,
-      "pct": 0.0
-     }
-    ]
-   },
-   "part": {
-    "n": 1,
-    "missing": 6,
-    "counts": [
-     {
-      "cat": "Yes",
-      "count": 0,
-      "pct": 0.0
-     },
-     {
-      "cat": "No",
-      "count": 1,
-      "pct": 100.0
-     }
-    ]
-   },
-   "self": {
-    "n": 6,
-    "missing": 1,
-    "counts": [
-     {
-      "cat": "Not ready",
-      "count": 1,
-      "pct": 16.7
-     },
-     {
-      "cat": "A little ready",
-      "count": 0,
-      "pct": 0.0
-     },
-     {
-      "cat": "Ready",
-      "count": 4,
-      "pct": 66.7
-     },
-     {
-      "cat": "Very much ready",
-      "count": 1,
-      "pct": 16.7
-     }
-    ]
-   },
-   "lgu": {
-    "n": 6,
-    "missing": 1,
-    "counts": [
-     {
-      "cat": "Not ready",
-      "count": 0,
-      "pct": 0.0
-     },
-     {
-      "cat": "A little ready",
-      "count": 4,
-      "pct": 66.7
-     },
-     {
-      "cat": "Ready",
-      "count": 1,
-      "pct": 16.7
-     },
-     {
-      "cat": "Very much ready",
-      "count": 1,
-      "pct": 16.7
-     }
-    ]
-   }
-  },
-  "Tawi-Tawi": {
-   "records": 4,
-   "heard": {
-    "n": 4,
-    "missing": 0,
-    "counts": [
-     {
-      "cat": "Yes",
-      "count": 4,
-      "pct": 100.0
-     },
-     {
-      "cat": "No",
-      "count": 0,
-      "pct": 0.0
-     }
-    ]
-   },
-   "aware": {
-    "n": 4,
-    "missing": 0,
-    "counts": [
-     {
-      "cat": "Low",
+      "heard": "Yes",
+      "participated": "No",
       "count": 2,
-      "pct": 50.0
+      "pct": 50.0,
+      "self_mean": 2.5,
+      "self_n": 2
      },
      {
-      "cat": "Medium",
-      "count": 2,
-      "pct": 50.0
-     },
-     {
-      "cat": "High",
+      "heard": "No",
+      "participated": "Yes",
       "count": 0,
-      "pct": 0.0
+      "pct": 0.0,
+      "self_mean": null,
+      "self_n": 0
+     },
+     {
+      "heard": "No",
+      "participated": "No",
+      "count": 2,
+      "pct": 50.0,
+      "self_mean": 1.5,
+      "self_n": 2
      }
     ]
    },
-   "part": {
-    "n": 4,
-    "missing": 0,
-    "counts": [
-     {
-      "cat": "Yes",
-      "count": 0,
-      "pct": 0.0
-     },
-     {
-      "cat": "No",
-      "count": 4,
-      "pct": 100.0
-     }
-    ]
-   },
-   "self": {
-    "n": 4,
-    "missing": 0,
-    "counts": [
-     {
-      "cat": "Not ready",
-      "count": 3,
-      "pct": 75.0
-     },
-     {
-      "cat": "A little ready",
-      "count": 0,
-      "pct": 0.0
-     },
-     {
-      "cat": "Ready",
-      "count": 1,
-      "pct": 25.0
-     },
-     {
-      "cat": "Very much ready",
-      "count": 0,
-      "pct": 0.0
-     }
-    ]
-   },
-   "lgu": {
-    "n": 4,
-    "missing": 0,
-    "counts": [
-     {
-      "cat": "Not ready",
-      "count": 2,
-      "pct": 50.0
-     },
-     {
-      "cat": "A little ready",
-      "count": 2,
-      "pct": 50.0
-     },
-     {
-      "cat": "Ready",
-      "count": 0,
-      "pct": 0.0
-     },
-     {
-      "cat": "Very much ready",
-      "count": 0,
-      "pct": 0.0
-     }
-    ]
-   }
+   "indicative": true
   },
   "Lanao del Sur": {
    "records": 21,
@@ -558,6 +600,10 @@
       "count": 5,
       "pct": 23.8
      }
+    ],
+    "ci95": [
+     54.9,
+     89.4
     ]
    },
    "aware": {
@@ -595,6 +641,10 @@
       "count": 12,
       "pct": 60.0
      }
+    ],
+    "ci95": [
+     21.9,
+     61.3
     ]
    },
    "self": {
@@ -621,7 +671,17 @@
       "count": 3,
       "pct": 15.0
      }
-    ]
+    ],
+    "mean": 2.45,
+    "band": "A little ready",
+    "ready_plus": {
+     "count": 8,
+     "pct": 40.0,
+     "ci95": [
+      21.9,
+      61.3
+     ]
+    }
    },
    "lgu": {
     "n": 17,
@@ -647,8 +707,67 @@
       "count": 4,
       "pct": 23.5
      }
+    ],
+    "mean": 2.82,
+    "band": "Ready",
+    "ready_plus": {
+     "count": 11,
+     "pct": 64.7,
+     "ci95": [
+      41.3,
+      82.7
+     ]
+    }
+   },
+   "paired": {
+    "n": 17,
+    "mean_diff": 0.41,
+    "ci95": [
+     0.18,
+     0.65
+    ],
+    "higher": 7,
+    "same": 10,
+    "lower": 0
+   },
+   "crosstab": {
+    "n": 20,
+    "cells": [
+     {
+      "heard": "Yes",
+      "participated": "Yes",
+      "count": 7,
+      "pct": 35.0,
+      "self_mean": 2.57,
+      "self_n": 7
+     },
+     {
+      "heard": "Yes",
+      "participated": "No",
+      "count": 8,
+      "pct": 40.0,
+      "self_mean": 2.29,
+      "self_n": 7
+     },
+     {
+      "heard": "No",
+      "participated": "Yes",
+      "count": 1,
+      "pct": 5.0,
+      "self_mean": 4.0,
+      "self_n": 1
+     },
+     {
+      "heard": "No",
+      "participated": "No",
+      "count": 4,
+      "pct": 20.0,
+      "self_mean": 2.0,
+      "self_n": 4
+     }
     ]
-   }
+   },
+   "indicative": false
   },
   "Maguindanao (combined)": {
    "records": 57,
@@ -666,6 +785,10 @@
       "count": 25,
       "pct": 44.6
      }
+    ],
+    "ci95": [
+     42.4,
+     67.6
     ]
    },
    "aware": {
@@ -703,6 +826,10 @@
       "count": 36,
       "pct": 69.2
      }
+    ],
+    "ci95": [
+     19.9,
+     44.3
     ]
    },
    "self": {
@@ -729,7 +856,17 @@
       "count": 5,
       "pct": 9.8
      }
-    ]
+    ],
+    "mean": 2.14,
+    "band": "A little ready",
+    "ready_plus": {
+     "count": 15,
+     "pct": 29.4,
+     "ci95": [
+      18.7,
+      43.0
+     ]
+    }
    },
    "lgu": {
     "n": 47,
@@ -755,8 +892,437 @@
       "count": 6,
       "pct": 12.8
      }
+    ],
+    "mean": 2.32,
+    "band": "A little ready",
+    "ready_plus": {
+     "count": 19,
+     "pct": 40.4,
+     "ci95": [
+      27.6,
+      54.7
+     ]
+    }
+   },
+   "paired": {
+    "n": 47,
+    "mean_diff": 0.11,
+    "ci95": [
+     -0.06,
+     0.28
+    ],
+    "higher": 9,
+    "same": 33,
+    "lower": 5
+   },
+   "crosstab": {
+    "n": 52,
+    "cells": [
+     {
+      "heard": "Yes",
+      "participated": "Yes",
+      "count": 8,
+      "pct": 15.4,
+      "self_mean": 2.57,
+      "self_n": 7
+     },
+     {
+      "heard": "Yes",
+      "participated": "No",
+      "count": 22,
+      "pct": 42.3,
+      "self_mean": 2.0,
+      "self_n": 20
+     },
+     {
+      "heard": "No",
+      "participated": "Yes",
+      "count": 8,
+      "pct": 15.4,
+      "self_mean": 2.83,
+      "self_n": 6
+     },
+     {
+      "heard": "No",
+      "participated": "No",
+      "count": 14,
+      "pct": 26.9,
+      "self_mean": 1.86,
+      "self_n": 14
+     }
     ]
-   }
+   },
+   "indicative": false
+  },
+  "Sulu": {
+   "records": 7,
+   "heard": {
+    "n": 4,
+    "missing": 3,
+    "counts": [
+     {
+      "cat": "Yes",
+      "count": 0,
+      "pct": 0.0
+     },
+     {
+      "cat": "No",
+      "count": 4,
+      "pct": 100.0
+     }
+    ],
+    "ci95": [
+     0.0,
+     49.0
+    ]
+   },
+   "aware": {
+    "n": 3,
+    "missing": 4,
+    "counts": [
+     {
+      "cat": "Low",
+      "count": 3,
+      "pct": 100.0
+     },
+     {
+      "cat": "Medium",
+      "count": 0,
+      "pct": 0.0
+     },
+     {
+      "cat": "High",
+      "count": 0,
+      "pct": 0.0
+     }
+    ]
+   },
+   "part": {
+    "n": 1,
+    "missing": 6,
+    "counts": [
+     {
+      "cat": "Yes",
+      "count": 0,
+      "pct": 0.0
+     },
+     {
+      "cat": "No",
+      "count": 1,
+      "pct": 100.0
+     }
+    ],
+    "ci95": [
+     0.0,
+     79.3
+    ]
+   },
+   "self": {
+    "n": 6,
+    "missing": 1,
+    "counts": [
+     {
+      "cat": "Not ready",
+      "count": 1,
+      "pct": 16.7
+     },
+     {
+      "cat": "A little ready",
+      "count": 0,
+      "pct": 0.0
+     },
+     {
+      "cat": "Ready",
+      "count": 4,
+      "pct": 66.7
+     },
+     {
+      "cat": "Very much ready",
+      "count": 1,
+      "pct": 16.7
+     }
+    ],
+    "mean": 2.83,
+    "band": "Ready",
+    "ready_plus": {
+     "count": 5,
+     "pct": 83.3,
+     "ci95": [
+      43.6,
+      97.0
+     ]
+    }
+   },
+   "lgu": {
+    "n": 6,
+    "missing": 1,
+    "counts": [
+     {
+      "cat": "Not ready",
+      "count": 0,
+      "pct": 0.0
+     },
+     {
+      "cat": "A little ready",
+      "count": 4,
+      "pct": 66.7
+     },
+     {
+      "cat": "Ready",
+      "count": 1,
+      "pct": 16.7
+     },
+     {
+      "cat": "Very much ready",
+      "count": 1,
+      "pct": 16.7
+     }
+    ],
+    "mean": 2.5,
+    "band": "A little ready",
+    "ready_plus": {
+     "count": 2,
+     "pct": 33.3,
+     "ci95": [
+      9.7,
+      70.0
+     ]
+    }
+   },
+   "paired": {
+    "n": 6,
+    "mean_diff": -0.33,
+    "ci95": [
+     -0.83,
+     0.33
+    ],
+    "higher": 1,
+    "same": 2,
+    "lower": 3
+   },
+   "crosstab": {
+    "n": 1,
+    "cells": [
+     {
+      "heard": "Yes",
+      "participated": "Yes",
+      "count": 0,
+      "pct": 0.0,
+      "self_mean": null,
+      "self_n": 0
+     },
+     {
+      "heard": "Yes",
+      "participated": "No",
+      "count": 0,
+      "pct": 0.0,
+      "self_mean": null,
+      "self_n": 0
+     },
+     {
+      "heard": "No",
+      "participated": "Yes",
+      "count": 0,
+      "pct": 0.0,
+      "self_mean": null,
+      "self_n": 0
+     },
+     {
+      "heard": "No",
+      "participated": "No",
+      "count": 1,
+      "pct": 100.0,
+      "self_mean": 4.0,
+      "self_n": 1
+     }
+    ]
+   },
+   "indicative": true
+  },
+  "Tawi-Tawi": {
+   "records": 4,
+   "heard": {
+    "n": 4,
+    "missing": 0,
+    "counts": [
+     {
+      "cat": "Yes",
+      "count": 4,
+      "pct": 100.0
+     },
+     {
+      "cat": "No",
+      "count": 0,
+      "pct": 0.0
+     }
+    ],
+    "ci95": [
+     51.0,
+     100.0
+    ]
+   },
+   "aware": {
+    "n": 4,
+    "missing": 0,
+    "counts": [
+     {
+      "cat": "Low",
+      "count": 2,
+      "pct": 50.0
+     },
+     {
+      "cat": "Medium",
+      "count": 2,
+      "pct": 50.0
+     },
+     {
+      "cat": "High",
+      "count": 0,
+      "pct": 0.0
+     }
+    ]
+   },
+   "part": {
+    "n": 4,
+    "missing": 0,
+    "counts": [
+     {
+      "cat": "Yes",
+      "count": 0,
+      "pct": 0.0
+     },
+     {
+      "cat": "No",
+      "count": 4,
+      "pct": 100.0
+     }
+    ],
+    "ci95": [
+     0.0,
+     49.0
+    ]
+   },
+   "self": {
+    "n": 4,
+    "missing": 0,
+    "counts": [
+     {
+      "cat": "Not ready",
+      "count": 3,
+      "pct": 75.0
+     },
+     {
+      "cat": "A little ready",
+      "count": 0,
+      "pct": 0.0
+     },
+     {
+      "cat": "Ready",
+      "count": 1,
+      "pct": 25.0
+     },
+     {
+      "cat": "Very much ready",
+      "count": 0,
+      "pct": 0.0
+     }
+    ],
+    "mean": 1.5,
+    "band": "Not ready",
+    "ready_plus": {
+     "count": 1,
+     "pct": 25.0,
+     "ci95": [
+      4.6,
+      69.9
+     ]
+    }
+   },
+   "lgu": {
+    "n": 4,
+    "missing": 0,
+    "counts": [
+     {
+      "cat": "Not ready",
+      "count": 2,
+      "pct": 50.0
+     },
+     {
+      "cat": "A little ready",
+      "count": 2,
+      "pct": 50.0
+     },
+     {
+      "cat": "Ready",
+      "count": 0,
+      "pct": 0.0
+     },
+     {
+      "cat": "Very much ready",
+      "count": 0,
+      "pct": 0.0
+     }
+    ],
+    "mean": 1.5,
+    "band": "Not ready",
+    "ready_plus": {
+     "count": 0,
+     "pct": 0.0,
+     "ci95": [
+      0.0,
+      49.0
+     ]
+    }
+   },
+   "paired": {
+    "n": 4,
+    "mean_diff": 0.0,
+    "ci95": [
+     -0.75,
+     0.75
+    ],
+    "higher": 1,
+    "same": 2,
+    "lower": 1
+   },
+   "crosstab": {
+    "n": 4,
+    "cells": [
+     {
+      "heard": "Yes",
+      "participated": "Yes",
+      "count": 0,
+      "pct": 0.0,
+      "self_mean": null,
+      "self_n": 0
+     },
+     {
+      "heard": "Yes",
+      "participated": "No",
+      "count": 4,
+      "pct": 100.0,
+      "self_mean": 1.5,
+      "self_n": 4
+     },
+     {
+      "heard": "No",
+      "participated": "Yes",
+      "count": 0,
+      "pct": 0.0,
+      "self_mean": null,
+      "self_n": 0
+     },
+     {
+      "heard": "No",
+      "participated": "No",
+      "count": 0,
+      "pct": 0.0,
+      "self_mean": null,
+      "self_n": 0
+     }
+    ]
+   },
+   "indicative": true
   }
  }
 }
